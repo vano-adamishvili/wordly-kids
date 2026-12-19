@@ -9,11 +9,12 @@ import FlashcardMode from "./FlashcardMode";
 import Wivi from "./Wivi";
 import { Art, Bubble, TopBar } from "./ui";
 
-export type ReviewScope = "all" | "1" | "2";
+export type ReviewScope = "all" | "1" | "2" | "3";
 const SCOPES: { scope: ReviewScope; ka: string; sub: string; art: string }[] = [
-  { scope: "all", ka: "ორივე დონე", sub: "ყველა სიტყვიდან", art: "sparkles" },
+  { scope: "all", ka: "ყველა დონე", sub: "ყველა სიტყვიდან", art: "sparkles" },
   { scope: "1", ka: "დონე 1", sub: "პირველი 120", art: "seedling" },
   { scope: "2", ka: "დონე 2", sub: "ახალი 120", art: "rocket" },
+  { scope: "3", ka: "Everybody Up 1", sub: "წიგნის 205 სიტყვა", art: "books" },
 ];
 const SESSION = 12;
 

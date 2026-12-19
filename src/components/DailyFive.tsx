@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { BookOpen, Check, Layers } from "lucide-react";
-import { categoryVars } from "@/data/categories";
+import { categoryVars, levelLabel } from "@/data/categories";
 import { useDailyFive } from "@/lib/daily";
 import { needsReview, statusOf, useProgress } from "@/lib/progress";
 import { categoryOf } from "@/lib/words";
@@ -44,7 +44,7 @@ export function DailyOverview() {
                 <div className="min-w-0 flex-1">
                   <p className="font-display truncate text-xl font-semibold leading-tight">{w.en}</p>
                   <p className="font-ka truncate text-xs font-bold text-[var(--deep)]">
-                    {tag} · {c.ka} · დონე {w.level}
+                    {tag} · {c.ka} · {levelLabel(w.level)}
                   </p>
                 </div>
                 {isDone ? (

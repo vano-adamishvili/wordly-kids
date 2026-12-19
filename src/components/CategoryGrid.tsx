@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { CATEGORIES, categoryVars, type Category, type Level } from "@/data/categories";
+import { CATEGORIES, catLabel, categoryVars, type Category, type Level } from "@/data/categories";
 import { useProgress, statusOf } from "@/lib/progress";
 import { wordsForCategory } from "@/lib/words";
 import { Art, ProgressBar } from "./ui";
@@ -39,7 +39,10 @@ export function CategoryCard({ c, index, learned, total }: { c: Category; index:
         <span className="rounded-full bg-white/80 px-2 py-0.5 text-xs font-extrabold text-[var(--deep)]">{index + 1}</span>
       </div>
       <p className="font-ka mt-3 text-[0.98rem] font-extrabold leading-snug text-ink">{c.ka}</p>
-      <p className="font-display text-xs font-medium text-[var(--deep)]">{c.name}</p>
+      <p className="font-display text-xs font-medium text-[var(--deep)]">
+        {catLabel(c)}
+        {c.pages ? <span className="font-ka"> · გვ. {c.pages}</span> : null}
+      </p>
       <div className="mt-auto flex items-center gap-2 pt-3">
         <ProgressBar value={learned} max={total} color="var(--accent)" track="rgb(255 255 255 / 0.85)" height={10} />
         <span className="shrink-0 text-xs font-extrabold text-[var(--deep)]">

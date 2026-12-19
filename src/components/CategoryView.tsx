@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect } from "react";
 import { BookOpen, Layers, Puzzle } from "lucide-react";
-import { categoryBySlug, categoryVars } from "@/data/categories";
+import { catLabel, categoryBySlug, categoryVars } from "@/data/categories";
 import { progressActions, statusOf, useProgress } from "@/lib/progress";
 import { wordsForCategory } from "@/lib/words";
 import { CategoryArt } from "./CategoryGrid";
@@ -25,14 +25,14 @@ export default function CategoryView({ slug }: { slug: string }) {
 
   return (
     <main style={categoryVars(cat)}>
-      <TopBar back="/categories" title={cat.ka} sub={cat.name} />
+      <TopBar back="/categories" title={cat.ka} sub={cat.pages ? `Everybody Up 1 · გვ. ${cat.pages}` : catLabel(cat)} />
       <div className="px-4">
         <section className="card overflow-hidden">
           <div className="relative flex items-center gap-4 bg-[var(--soft)] px-5 py-6">
             <CategoryArt c={cat} size="lg" />
             <div className="min-w-0 flex-1">
               <p className="font-ka text-xl font-extrabold leading-tight">{cat.ka}</p>
-              <p className="font-display text-sm text-[var(--deep)]">{cat.name} · 10 სიტყვა</p>
+              <p className="font-display text-sm text-[var(--deep)]">{catLabel(cat)} · {words.length} სიტყვა</p>
               <div className="mt-3 flex items-center gap-2">
                 <ProgressBar value={learned} max={words.length} color="var(--accent)" track="rgb(255 255 255 / 0.9)" />
                 <span className="shrink-0 text-sm font-extrabold text-[var(--deep)]">

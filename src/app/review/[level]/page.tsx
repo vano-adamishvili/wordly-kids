@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { ReviewSession, type ReviewScope } from "@/components/MixedReview";
 
-const SCOPES: ReviewScope[] = ["all", "1", "2"];
+const SCOPES: ReviewScope[] = ["all", "1", "2", "3"];
 
 export function generateStaticParams() {
   return SCOPES.map((level) => ({ level }));

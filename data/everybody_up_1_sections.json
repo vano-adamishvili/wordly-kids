@@ -1,0 +1,116 @@
+[
+ {
+  "slug": "eu-hello",
+  "en": "Hello & Classroom",
+  "ka": "მისალმება და კლასი",
+  "pages": "2–3"
+ },
+ {
+  "slug": "eu-school",
+  "en": "School & Shapes",
+  "ka": "სკოლა და ფორმები",
+  "pages": "4–11"
+ },
+ {
+  "slug": "eu-art",
+  "en": "Art & Colors",
+  "ka": "ხატვა და ფერები",
+  "pages": "12–19"
+ },
+ {
+  "slug": "eu-sounds-1",
+  "en": "Sounds 1",
+  "ka": "ბგერები 1",
+  "pages": "20"
+ },
+ {
+  "slug": "eu-numbers",
+  "en": "Numbers & Birthday",
+  "ka": "რიცხვები და დაბადების დღე",
+  "pages": "22–23"
+ },
+ {
+  "slug": "eu-toys",
+  "en": "Toys & Games",
+  "ka": "სათამაშოები და თამაში",
+  "pages": "24–29"
+ },
+ {
+  "slug": "eu-family",
+  "en": "Family",
+  "ka": "ოჯახი",
+  "pages": "30–31"
+ },
+ {
+  "slug": "eu-food",
+  "en": "Food",
+  "ka": "საჭმელი",
+  "pages": "32–37"
+ },
+ {
+  "slug": "eu-sounds-2",
+  "en": "Sounds 2",
+  "ka": "ბგერები 2",
+  "pages": "38"
+ },
+ {
+  "slug": "eu-nature",
+  "en": "Nature",
+  "ka": "ბუნება",
+  "pages": "40–41"
+ },
+ {
+  "slug": "eu-playtime",
+  "en": "Playtime",
+  "ka": "თამაშის დრო",
+  "pages": "42–45"
+ },
+ {
+  "slug": "eu-small-animals",
+  "en": "Small Animals",
+  "ka": "პატარა ცხოველები",
+  "pages": "46–47"
+ },
+ {
+  "slug": "eu-zoo",
+  "en": "At the Zoo",
+  "ka": "ზოოპარკში",
+  "pages": "48–55"
+ },
+ {
+  "slug": "eu-sounds-3",
+  "en": "Sounds 3",
+  "ka": "ბგერები 3",
+  "pages": "56"
+ },
+ {
+  "slug": "eu-body",
+  "en": "My Body & Face",
+  "ka": "სხეული და სახე",
+  "pages": "58–61"
+ },
+ {
+  "slug": "eu-habits",
+  "en": "Healthy Habits",
+  "ka": "ჯანსაღი ჩვევები",
+  "pages": "61–65"
+ },
+ {
+  "slug": "eu-adjectives",
+  "en": "Describing Words",
+  "ka": "აღწერითი სიტყვები",
+  "pages": "66–69"
+ },
+ {
+  "slug": "eu-transport",
+  "en": "Transportation",
+  "ka": "ტრანსპორტი",
+  "pages": "67–73"
+ },
+ {
+  "slug": "eu-sounds-4",
+  "en": "Sounds 4",
+  "ka": "ბგერები 4",
+  "pages": "74"
+ }
+]

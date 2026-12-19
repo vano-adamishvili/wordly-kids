@@ -1,13 +1,14 @@
 import CategoryGrid from "@/components/CategoryGrid";
 import { TopBar } from "@/components/ui";
-import { LEVELS } from "@/data/categories";
+import { CATEGORIES, LEVELS } from "@/data/categories";
+import { WORDS } from "@/lib/words";
 
 export const metadata = { title: "თემები · Wivilo" };
 
 export default function CategoriesPage() {
   return (
     <main>
-      <TopBar back="/" title="სასწავლო სამყაროები" sub="24 თემა · 240 სიტყვა" />
+      <TopBar back="/" title="სასწავლო სამყაროები" sub={`${CATEGORIES.length} თემა · ${WORDS.length} სიტყვა`} />
       <div className="space-y-8 px-4">
         {LEVELS.map(({ level, ka, sub }) => (
           <section key={level} aria-labelledby={`level-${level}`}>
@@ -15,7 +16,9 @@ export default function CategoriesPage() {
               <h2 id={`level-${level}`} className="font-ka text-lg font-extrabold">
                 {ka}
               </h2>
-              <span className="font-ka text-xs font-bold text-ink-soft">{sub} · 12 თემა</span>
+              <span className="font-ka text-xs font-bold text-ink-soft">
+                {sub} · {CATEGORIES.filter((c) => c.level === level).length} თემა
+              </span>
             </div>
             <CategoryGrid level={level} />
           </section>

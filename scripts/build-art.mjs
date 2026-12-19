@@ -48,7 +48,30 @@ const UI_ART = [
   "maple-leaf", "health-worker", "firefighter", "cook", "mantelpiece-clock", "light-bulb", "mirror", "smiling-face-with-halo",
   "person-superhero", "hugging-face", "ringed-planet", "astronaut", "snow-capped-mountain", "calendar", "card-index-dividers",
   "joystick", "magic-wand", "light-bulb", "paintbrush",
+  // Everybody Up 1 sections
+  "waving-hand", "speaking-head", "input-latin-letters", "notebook", "crayon", "beetle", "balloon", "sleeping-face",
+  "input-numbers", "birthday-cake", "party-popper", "game-die", "woman", "man", "pizza", "cookie", "beverage-box",
+  "baseball", "bathtub", "national-park", "blossom", "playground-slide", "person-biking", "frog", "ant", "spider",
+  "elephant", "giraffe", "fox", "minibus", "nose", "soap", "clapping-hands", "bus", "locomotive", "sailboat", "rose",
+  "donkey", "bone", "world-map", "lion",
 ];
+
+// Level 3 (Everybody Up 1): illustration names come from the CSV's "Art" column
+function readBookArt() {
+  const text = readFileSync(new URL("../data/everybody_up_1.csv", import.meta.url), "utf8").replace(/^\uFEFF/, "");
+  const lines = text.trim().split(/\r?\n/);
+  const out = {};
+  for (const line of lines.slice(1)) {
+    const cells = line.match(/("([^"]|"")*"|[^,]*)(,|$)/g).map((c) => c.replace(/,$/, "").replace(/^"|"$/g, "").replace(/""/g, '"'));
+    out[cells[0]] = cells[12];
+  }
+  return out;
+}
+const SWATCHES = {};
+for (const [id, art] of Object.entries(readBookArt())) {
+  if (art.startsWith("swatch:")) SWATCHES[id] = art.slice(7);
+  else WORD_ART[id] = art;
+}
 
 function svgFor(name) {
   if (name.startsWith("custom:")) {
@@ -72,6 +95,7 @@ for (const [id, name] of Object.entries(WORD_ART)) {
 }
 for (const name of new Set(UI_ART)) writeFileSync(new URL(`ui/${name}.svg`, out), svgFor(name));
 writeFileSync(new URL("../src/data/art-keys.json", import.meta.url), JSON.stringify(WORD_ART) + "\n");
+writeFileSync(new URL("../src/data/swatches.json", import.meta.url), JSON.stringify(SWATCHES) + "\n");
 console.log(`art: ${n} word illustrations, ${UI_ART.length} ui illustrations`);
 if (!existsSync(new URL("../public/art/README.txt", import.meta.url)))
   writeFileSync(new URL("README.txt", out), "Placeholder illustrations: Fluent Emoji Flat (MIT License, Microsoft Corporation) + custom SVGs.\nFinal artwork goes to public/images/NNN.webp and overrides these automatically.\n");

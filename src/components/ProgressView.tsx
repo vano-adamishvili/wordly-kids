@@ -187,14 +187,14 @@ export default function ProgressView() {
 
         {/* Levels */}
         <section className="card p-5 lg:col-span-2">
-          <div className="mb-4 grid grid-cols-2 gap-2 rounded-2xl bg-ink/5 p-1" role="tablist" aria-label="დონე">
+          <div className="mb-4 grid grid-cols-3 gap-1 rounded-2xl bg-ink/5 p-1" role="tablist" aria-label="დონე">
             {LEVELS.map(({ level, ka }) => (
               <button
                 key={level}
                 role="tab"
                 aria-selected={tab === level}
                 onClick={() => setTab(level)}
-                className={`focus-ring font-ka min-h-11 rounded-xl text-sm font-extrabold transition ${tab === level ? "bg-white text-lavender-deep shadow-[var(--shadow-soft)]" : "text-ink-soft"}`}
+                className={`focus-ring font-ka min-h-11 rounded-xl px-1 text-xs font-extrabold leading-tight transition ${tab === level ? "bg-white text-lavender-deep shadow-[var(--shadow-soft)]" : "text-ink-soft"}`}
               >
                 {ka}
               </button>
@@ -258,7 +258,7 @@ function LevelStats({ level }: { level: Level }) {
         </div>
       </div>
       <p className="font-ka mt-3 text-xs text-ink-soft">
-        დონის დასრულება: {mastered}/{ws.length} სიტყვა · {cats.filter((c) => wordsForCategory(c.slug).every((w) => statusOf(p, w.id) === "learned")).length}/12 თემა
+        დონის დასრულება: {mastered}/{ws.length} სიტყვა · {cats.filter((c) => wordsForCategory(c.slug).every((w) => statusOf(p, w.id) === "learned")).length}/{cats.length} თემა
       </p>
       <ul className="mt-4 grid grid-cols-1 gap-1 sm:grid-cols-2">
         {cats.map((c) => {

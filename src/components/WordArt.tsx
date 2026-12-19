@@ -1,4 +1,5 @@
 import { COLOR_SWATCH } from "@/data/emoji";
+import BOOK_SWATCHES from "@/data/swatches.json";
 import type { Word } from "@/lib/words";
 import { hasAsset } from "@/lib/assets";
 
@@ -17,7 +18,7 @@ const SIZES = {
  */
 export default function WordArt({ word, size = "md", className = "" }: { word: Word; size?: keyof typeof SIZES; className?: string }) {
   const dim = SIZES[size];
-  const swatch = COLOR_SWATCH[word.id];
+  const swatch = COLOR_SWATCH[word.id] ?? (BOOK_SWATCHES as Record<string, string>)[word.id];
 
   if (hasAsset(word.image)) {
     // eslint-disable-next-line @next/next/no-img-element

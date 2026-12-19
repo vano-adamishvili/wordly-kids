@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { BookOpen, Flame, Layers, Puzzle, Star, ChevronRight } from "lucide-react";
-import { CATEGORIES, categoryBySlug, categoryVars } from "@/data/categories";
+import { CATEGORIES, catLabel, categoryBySlug, categoryVars, levelLabel } from "@/data/categories";
 import { DAILY_GOAL, streak, todayCount, useProgress, statusOf } from "@/lib/progress";
 import { WORDS, wordsForCategory } from "@/lib/words";
 import CategoryGrid, { CategoryArt } from "./CategoryGrid";
@@ -128,13 +128,16 @@ export default function HomeDashboard() {
 
       {/* Current world + modes */}
       <section className="mt-6" style={categoryVars(next)}>
-        <h2 className="font-ka mb-3 text-lg font-extrabold">ახლანდელი თემა · დონე {level}</h2>
+        <h2 className="font-ka mb-3 text-lg font-extrabold">ახლანდელი თემა · {levelLabel(level)}</h2>
         <div className="card overflow-hidden">
           <div className="flex items-center gap-3 bg-[var(--soft)] p-4">
             <CategoryArt c={next} />
             <div className="min-w-0 flex-1" suppressHydrationWarning>
               <p className="font-ka truncate text-lg font-extrabold">{next.ka}</p>
-              <p className="font-display text-sm text-[var(--deep)]">{next.name}</p>
+              <p className="font-display text-sm text-[var(--deep)]">
+                {catLabel(next)}
+                {next.pages ? ` · გვ. ${next.pages}` : ""}
+              </p>
               <div className="mt-2 flex items-center gap-2">
                 <ProgressBar value={nextLearned} max={nextWords.length} color="var(--accent)" track="rgb(255 255 255 / 0.9)" height={10} />
                 <span className="shrink-0 text-xs font-extrabold text-[var(--deep)]">

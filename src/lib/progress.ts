@@ -30,7 +30,7 @@ export type Progress = {
   /** ids of words practised per day (YYYY-MM-DD) – added in v1.1, optional */
   daily?: Record<string, number[]>;
   /** v1.2 (optional): selected level on the dashboard */
-  level?: 1 | 2;
+  level?: 1 | 2 | 3;
   /** v1.2 (optional): Wivi's Level 2 intro was shown */
   seenLevel2Intro?: boolean;
   /** v1.2 (optional): Wivi's Daily 5 – persisted per day */
@@ -172,7 +172,7 @@ export const progressActions = {
       };
     }, id);
   },
-  setLevel(level: 1 | 2) {
+  setLevel(level: 1 | 2 | 3) {
     const cur = read();
     if (cur.level !== level) write({ ...cur, level });
   },

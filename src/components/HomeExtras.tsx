@@ -107,7 +107,7 @@ export function PracticeTools() {
         </span>
         <span className="min-w-0">
           <span className="font-ka block text-[0.8rem] font-extrabold leading-tight">შერეული გამეორება</span>
-          <span className="font-ka block text-[0.7rem] text-ink-soft">ორივე დონიდან</span>
+          <span className="font-ka block text-[0.7rem] text-ink-soft">ყველა დონიდან</span>
         </span>
       </Link>
       <Link

@@ -1,0 +1,206 @@
+ID,Category,English,ქართული,English sentence,Sentence ქართული,English audio,Parent audio,Image file,Learning status,Level,Page,Art
+1001,eu-hello,Hello,გამარჯობა,Hello! I'm Danny.,გამარჯობა! მე დენი ვარ.,audio/en/1001.mp3,audio/parents/1001.mp3,images/1001.webp,New,3,2,waving-hand
+1002,eu-hello,Name,სახელი,My name is Emma.,მე ემა მქვია.,audio/en/1002.mp3,audio/parents/1002.mp3,images/1002.webp,New,3,2,name-badge
+1003,eu-hello,Alphabet,ანბანი,I can say the alphabet.,მე შემიძლია ანბანის თქმა.,audio/en/1003.mp3,audio/parents/1003.mp3,images/1003.webp,New,3,3,input-latin-letters
+1004,eu-hello,Answer,პასუხი,I know the answer.,მე პასუხი ვიცი.,audio/en/1004.mp3,audio/parents/1004.mp3,images/1004.webp,New,3,3,light-bulb
+1005,eu-hello,Ask,შეეკითხო,Ask your teacher.,შეეკითხე მასწავლებელს.,audio/en/1005.mp3,audio/parents/1005.mp3,images/1005.webp,New,3,3,red-question-mark
+1006,eu-hello,Count,თვლა,Count to ten.,დაითვალე ათამდე.,audio/en/1006.mp3,audio/parents/1006.mp3,images/1006.webp,New,3,3,input-numbers
+1007,eu-hello,Listen,მოუსმინე,Listen to the song.,მოუსმინე სიმღერას.,audio/en/1007.mp3,audio/parents/1007.mp3,images/1007.webp,New,3,3,headphone
+1008,eu-hello,Point,თითით ჩვენება,Point to the door.,თითით აჩვენე კარი.,audio/en/1008.mp3,audio/parents/1008.mp3,images/1008.webp,New,3,3,backhand-index-pointing-right
+1009,eu-hello,Talk,ლაპარაკი,Talk to your friend.,ელაპარაკე შენს მეგობარს.,audio/en/1009.mp3,audio/parents/1009.mp3,images/1009.webp,New,3,3,speaking-head
+1010,eu-school,Backpack,ზურგჩანთა,My backpack is big.,ჩემი ზურგჩანთა დიდია.,audio/en/1010.mp3,audio/parents/1010.mp3,images/1010.webp,New,3,4,backpack
+1011,eu-school,Eraser,საშლელი,I have an eraser.,მე საშლელი მაქვს.,audio/en/1011.mp3,audio/parents/1011.mp3,images/1011.webp,New,3,4,custom:eraser
+1012,eu-school,Pen,კალამი,This is my pen.,ეს ჩემი კალამია.,audio/en/1012.mp3,audio/parents/1012.mp3,images/1012.webp,New,3,4,pen
+1013,eu-school,Pencil,ფანქარი,I have a red pencil.,მე წითელი ფანქარი მაქვს.,audio/en/1013.mp3,audio/parents/1013.mp3,images/1013.webp,New,3,4,pencil
+1014,eu-school,Pencil case,პენალი,My pencil case is blue.,ჩემი პენალი ლურჯია.,audio/en/1014.mp3,audio/parents/1014.mp3,images/1014.webp,New,3,4,custom:pencil-case
+1015,eu-school,Ruler,სახაზავი,The ruler is long.,სახაზავი გრძელია.,audio/en/1015.mp3,audio/parents/1015.mp3,images/1015.webp,New,3,4,straight-ruler
+1016,eu-school,Book,წიგნი,Open your book.,გახსენი შენი წიგნი.,audio/en/1016.mp3,audio/parents/1016.mp3,images/1016.webp,New,3,6,open-book
+1017,eu-school,Chair,სკამი,Sit on the chair.,დაჯექი სკამზე.,audio/en/1017.mp3,audio/parents/1017.mp3,images/1017.webp,New,3,6,chair
+1018,eu-school,Desk,მერხი,My bag is on the desk.,ჩემი ჩანთა მერხზე დევს.,audio/en/1018.mp3,audio/parents/1018.mp3,images/1018.webp,New,3,6,custom:desk
+1019,eu-school,Notebook,რვეული,Write in your notebook.,დაწერე შენს რვეულში.,audio/en/1019.mp3,audio/parents/1019.mp3,images/1019.webp,New,3,6,notebook
+1020,eu-school,Look,შეხედე!,Look at the board!,შეხედე დაფას!,audio/en/1020.mp3,audio/parents/1020.mp3,images/1020.webp,New,3,8,eyes
+1021,eu-school,Story,ამბავი,I like this story.,მე ეს ამბავი მომწონს.,audio/en/1021.mp3,audio/parents/1021.mp3,images/1021.webp,New,3,8,books
+1022,eu-school,Thanks,გმადლობ,Thanks for the book!,გმადლობ წიგნისთვის!,audio/en/1022.mp3,audio/parents/1022.mp3,images/1022.webp,New,3,44,folded-hands
+1023,eu-school,Circle,წრე,Draw a circle.,დახატე წრე.,audio/en/1023.mp3,audio/parents/1023.mp3,images/1023.webp,New,3,10,custom:shape-circle
+1024,eu-school,Square,კვადრატი,This is a red square.,ეს წითელი კვადრატია.,audio/en/1024.mp3,audio/parents/1024.mp3,images/1024.webp,New,3,10,custom:shape-square
+1025,eu-school,Rectangle,მართკუთხედი,The door is a rectangle.,კარი მართკუთხედია.,audio/en/1025.mp3,audio/parents/1025.mp3,images/1025.webp,New,3,10,custom:shape-rectangle
+1026,eu-school,Triangle,სამკუთხედი,Draw a triangle.,დახატე სამკუთხედი.,audio/en/1026.mp3,audio/parents/1026.mp3,images/1026.webp,New,3,10,custom:shape-triangle
+1027,eu-school,Yes,დიახ,"Yes, it is.","დიახ, ასეა.",audio/en/1027.mp3,audio/parents/1027.mp3,images/1027.webp,New,3,10,check-mark-button
+1028,eu-school,No,არა,"No, it isn't.","არა, ასე არ არის.",audio/en/1028.mp3,audio/parents/1028.mp3,images/1028.webp,New,3,10,cross-mark
+1029,eu-art,Chalk,ცარცი,I draw with chalk.,მე ცარცით ვხატავ.,audio/en/1029.mp3,audio/parents/1029.mp3,images/1029.webp,New,3,12,custom:chalk
+1030,eu-art,Glue,წებო,I need some glue.,წებო მჭირდება.,audio/en/1030.mp3,audio/parents/1030.mp3,images/1030.webp,New,3,12,custom:glue
+1031,eu-art,Paper,ფურცელი,I have white paper.,მე თეთრი ფურცელი მაქვს.,audio/en/1031.mp3,audio/parents/1031.mp3,images/1031.webp,New,3,12,page-facing-up
+1032,eu-art,Paint,საღებავი,The paint is blue.,საღებავი ლურჯია.,audio/en/1032.mp3,audio/parents/1032.mp3,images/1032.webp,New,3,12,artist-palette
+1033,eu-art,Tape,ლენტი,Use the tape.,გამოიყენე ლენტი.,audio/en/1033.mp3,audio/parents/1033.mp3,images/1033.webp,New,3,12,custom:tape
+1034,eu-art,Yarn,ძაფი,The yarn is pink.,ძაფი ვარდისფერია.,audio/en/1034.mp3,audio/parents/1034.mp3,images/1034.webp,New,3,12,yarn
+1035,eu-art,Color,ფერი,What color is it?,რა ფერისაა?,audio/en/1035.mp3,audio/parents/1035.mp3,images/1035.webp,New,3,14,crayon
+1036,eu-art,Black,შავი,My cat is black.,ჩემი კატა შავია.,audio/en/1036.mp3,audio/parents/1036.mp3,images/1036.webp,New,3,14,swatch:#111827
+1037,eu-art,Blue,ლურჯი,My pen is blue.,ჩემი კალამი ლურჯია.,audio/en/1037.mp3,audio/parents/1037.mp3,images/1037.webp,New,3,14,swatch:#3B82F6
+1038,eu-art,Red,წითელი,The apple is red.,ვაშლი წითელია.,audio/en/1038.mp3,audio/parents/1038.mp3,images/1038.webp,New,3,14,swatch:#EF4444
+1039,eu-art,White,თეთრი,The paper is white.,ფურცელი თეთრია.,audio/en/1039.mp3,audio/parents/1039.mp3,images/1039.webp,New,3,14,swatch:#FFFFFF
+1040,eu-art,Yellow,ყვითელი,The sun is yellow.,მზე ყვითელია.,audio/en/1040.mp3,audio/parents/1040.mp3,images/1040.webp,New,3,14,swatch:#FACC15
+1041,eu-art,Brown,ყავისფერი,The bear is brown.,დათვი ყავისფერია.,audio/en/1041.mp3,audio/parents/1041.mp3,images/1041.webp,New,3,18,swatch:#92400E
+1042,eu-art,Gray,ნაცრისფერი,The elephant is gray.,სპილო ნაცრისფერია.,audio/en/1042.mp3,audio/parents/1042.mp3,images/1042.webp,New,3,18,swatch:#9CA3AF
+1043,eu-art,Green,მწვანე,The frog is green.,ბაყაყი მწვანეა.,audio/en/1043.mp3,audio/parents/1043.mp3,images/1043.webp,New,3,18,swatch:#22C55E
+1044,eu-art,Orange,ნარინჯისფერი,I have an orange ball.,მე ნარინჯისფერი ბურთი მაქვს.,audio/en/1044.mp3,audio/parents/1044.mp3,images/1044.webp,New,3,18,swatch:#FB923C
+1045,eu-art,Pink,ვარდისფერი,Her dress is pink.,მისი კაბა ვარდისფერია.,audio/en/1045.mp3,audio/parents/1045.mp3,images/1045.webp,New,3,18,swatch:#F472B6
+1046,eu-art,Purple,იისფერი,The flower is purple.,ყვავილი იისფერია.,audio/en/1046.mp3,audio/parents/1046.mp3,images/1046.webp,New,3,18,swatch:#A855F7
+1047,eu-art,Share,გაზიარება,Let's share the crayons.,"მოდი, ფანქრები გავიყოთ.",audio/en/1047.mp3,audio/parents/1047.mp3,images/1047.webp,New,3,16,handshake
+1048,eu-sounds-1,Bag,ჩანთა,I have a big bag.,მე დიდი ჩანთა მაქვს.,audio/en/1048.mp3,audio/parents/1048.mp3,images/1048.webp,New,3,20,handbag
+1049,eu-sounds-1,Dad,მამა,My dad is tall.,მამაჩემი მაღალია.,audio/en/1049.mp3,audio/parents/1049.mp3,images/1049.webp,New,3,20,man
+1050,eu-sounds-1,Mat,პატარა ხალიჩა,The cat is on the mat.,კატა ხალიჩაზეა.,audio/en/1050.mp3,audio/parents/1050.mp3,images/1050.webp,New,3,20,custom:carpet
+1051,eu-sounds-1,Nap,ჩათვლემა,The baby takes a nap.,ჩვილი თვლემს.,audio/en/1051.mp3,audio/parents/1051.mp3,images/1051.webp,New,3,20,sleeping-face
+1052,eu-sounds-1,Tag,იარლიყი,The tag is on the bag.,იარლიყი ჩანთაზეა.,audio/en/1052.mp3,audio/parents/1052.mp3,images/1052.webp,New,3,20,label
+1053,eu-sounds-1,Bug,ხოჭო,I see a bug.,მე ხოჭოს ვხედავ.,audio/en/1053.mp3,audio/parents/1053.mp3,images/1053.webp,New,3,20,beetle
+1054,eu-sounds-1,Mud,ტალახი,My shoes are in the mud.,ჩემი ფეხსაცმელი ტალახშია.,audio/en/1054.mp3,audio/parents/1054.mp3,images/1054.webp,New,3,20,custom:mud
+1055,eu-sounds-1,Dig,თხრა,The dog can dig.,ძაღლს თხრა შეუძლია.,audio/en/1055.mp3,audio/parents/1055.mp3,images/1055.webp,New,3,20,custom:dig
+1056,eu-sounds-1,Pit,კურკა,A peach has a pit.,ატამს კურკა აქვს.,audio/en/1056.mp3,audio/parents/1056.mp3,images/1056.webp,New,3,20,avocado
+1057,eu-sounds-1,Nod,თავის დაქნევა,Nod your head.,თავი დააქნიე.,audio/en/1057.mp3,audio/parents/1057.mp3,images/1057.webp,New,3,20,head-shaking-vertically
+1058,eu-sounds-1,Top,ბზრიალა,My top can spin.,ჩემი ბზრიალა ტრიალებს.,audio/en/1058.mp3,audio/parents/1058.mp3,images/1058.webp,New,3,20,custom:top
+1059,eu-sounds-1,Pop,გახეთქვა,The balloon will pop.,ბუშტი გასკდება.,audio/en/1059.mp3,audio/parents/1059.mp3,images/1059.webp,New,3,20,balloon
+1060,eu-numbers,One,ერთი,I have one nose.,მე ერთი ცხვირი მაქვს.,audio/en/1060.mp3,audio/parents/1060.mp3,images/1060.webp,New,3,22,custom:num-1
+1061,eu-numbers,Two,ორი,I have two eyes.,მე ორი თვალი მაქვს.,audio/en/1061.mp3,audio/parents/1061.mp3,images/1061.webp,New,3,22,custom:num-2
+1062,eu-numbers,Three,სამი,I see three birds.,მე სამ ჩიტს ვხედავ.,audio/en/1062.mp3,audio/parents/1062.mp3,images/1062.webp,New,3,22,custom:num-3
+1063,eu-numbers,Four,ოთხი,A dog has four legs.,ძაღლს ოთხი ფეხი აქვს.,audio/en/1063.mp3,audio/parents/1063.mp3,images/1063.webp,New,3,22,custom:num-4
+1064,eu-numbers,Five,ხუთი,I have five fingers.,მე ხუთი თითი მაქვს.,audio/en/1064.mp3,audio/parents/1064.mp3,images/1064.webp,New,3,22,custom:num-5
+1065,eu-numbers,Six,ექვსი,I have six crayons.,მე ექვსი ფანქარი მაქვს.,audio/en/1065.mp3,audio/parents/1065.mp3,images/1065.webp,New,3,22,custom:num-6
+1066,eu-numbers,Seven,შვიდი,I am seven years old.,მე შვიდი წლის ვარ.,audio/en/1066.mp3,audio/parents/1066.mp3,images/1066.webp,New,3,22,custom:num-7
+1067,eu-numbers,Eight,რვა,A spider has eight legs.,ობობას რვა ფეხი აქვს.,audio/en/1067.mp3,audio/parents/1067.mp3,images/1067.webp,New,3,22,custom:num-8
+1068,eu-numbers,Nine,ცხრა,I have nine balls.,მე ცხრა ბურთი მაქვს.,audio/en/1068.mp3,audio/parents/1068.mp3,images/1068.webp,New,3,22,custom:num-9
+1069,eu-numbers,Ten,ათი,I have ten toes.,ფეხებზე ათი თითი მაქვს.,audio/en/1069.mp3,audio/parents/1069.mp3,images/1069.webp,New,3,22,custom:num-10
+1070,eu-numbers,Eleven,თერთმეტი,There are eleven cars.,აქ თერთმეტი მანქანაა.,audio/en/1070.mp3,audio/parents/1070.mp3,images/1070.webp,New,3,22,custom:num-11
+1071,eu-numbers,Twelve,თორმეტი,I have twelve pencils.,მე თორმეტი ფანქარი მაქვს.,audio/en/1071.mp3,audio/parents/1071.mp3,images/1071.webp,New,3,22,custom:num-12
+1072,eu-numbers,Birthday,დაბადების დღე,Today is my birthday!,დღეს ჩემი დაბადების დღეა!,audio/en/1072.mp3,audio/parents/1072.mp3,images/1072.webp,New,3,22,birthday-cake
+1073,eu-numbers,Happy,ბედნიერი,I am happy today.,დღეს ბედნიერი ვარ.,audio/en/1073.mp3,audio/parents/1073.mp3,images/1073.webp,New,3,22,grinning-face
+1074,eu-toys,Toys,სათამაშოები,I like my toys.,მე ჩემი სათამაშოები მიყვარს.,audio/en/1074.mp3,audio/parents/1074.mp3,images/1074.webp,New,3,24,teddy-bear
+1075,eu-toys,Ball,ბურთი,Throw the ball.,ბურთი ესროლე.,audio/en/1075.mp3,audio/parents/1075.mp3,images/1075.webp,New,3,24,soccer-ball
+1076,eu-toys,Car,მანქანა,My car is red.,ჩემი მანქანა წითელია.,audio/en/1076.mp3,audio/parents/1076.mp3,images/1076.webp,New,3,24,automobile
+1077,eu-toys,Doll,თოჯინა,This is my doll.,ეს ჩემი თოჯინაა.,audio/en/1077.mp3,audio/parents/1077.mp3,images/1077.webp,New,3,24,nesting-dolls
+1078,eu-toys,Kite,ფრანი,My kite can fly.,ჩემს ფრანს ფრენა შეუძლია.,audio/en/1078.mp3,audio/parents/1078.mp3,images/1078.webp,New,3,24,kite
+1079,eu-toys,Card,ბარათი,This is a birthday card.,ეს დაბადების დღის ბარათია.,audio/en/1079.mp3,audio/parents/1079.mp3,images/1079.webp,New,3,28,envelope
+1080,eu-toys,Game,თამაში,Let's play a game.,"მოდი, ვითამაშოთ.",audio/en/1080.mp3,audio/parents/1080.mp3,images/1080.webp,New,3,28,game-die
+1081,eu-toys,Marble,მინის ბურთულა,I have a blue marble.,მე ლურჯი მინის ბურთულა მაქვს.,audio/en/1081.mp3,audio/parents/1081.mp3,images/1081.webp,New,3,28,crystal-ball
+1082,eu-toys,Puzzle,თავსატეხი,I can do this puzzle.,ამ თავსატეხს ავაწყობ.,audio/en/1082.mp3,audio/parents/1082.mp3,images/1082.webp,New,3,28,puzzle-piece
+1083,eu-toys,Play,თამაში,We play together.,ჩვენ ერთად ვთამაშობთ.,audio/en/1083.mp3,audio/parents/1083.mp3,images/1083.webp,New,3,27,flying-disc
+1084,eu-toys,Start,დაწყება,Start here.,აქედან დაიწყე.,audio/en/1084.mp3,audio/parents/1084.mp3,images/1084.webp,New,3,25,play-button
+1085,eu-toys,Finish,დასრულება,I finish first!,მე პირველი ვამთავრებ!,audio/en/1085.mp3,audio/parents/1085.mp3,images/1085.webp,New,3,25,chequered-flag
+1086,eu-toys,Go,წასვლა,Go to the park.,წადი პარკში.,audio/en/1086.mp3,audio/parents/1086.mp3,images/1086.webp,New,3,25,right-arrow
+1087,eu-toys,Back,უკან,Go back two spaces.,ორი უჯრით უკან დაბრუნდი.,audio/en/1087.mp3,audio/parents/1087.mp3,images/1087.webp,New,3,25,back-arrow
+1088,eu-toys,Ahead,წინ,Go ahead three spaces.,სამი უჯრით წინ წადი.,audio/en/1088.mp3,audio/parents/1088.mp3,images/1088.webp,New,3,25,fast-forward-button
+1089,eu-toys,Turn,"რიგი, ჯერი",It's my turn.,ახლა ჩემი ჯერია.,audio/en/1089.mp3,audio/parents/1089.mp3,images/1089.webp,New,3,26,counterclockwise-arrows-button
+1090,eu-toys,Space,სივრცე; ადგილი,Move one space.,ერთი უჯრით გადადი.,audio/en/1090.mp3,audio/parents/1090.mp3,images/1090.webp,New,3,25,white-large-square
+1091,eu-family,Family,ოჯახი,This is my family.,ეს ჩემი ოჯახია.,audio/en/1091.mp3,audio/parents/1091.mp3,images/1091.webp,New,3,30,people-hugging
+1092,eu-family,Mother,დედა,This is my mother.,ეს დედაჩემია.,audio/en/1092.mp3,audio/parents/1092.mp3,images/1092.webp,New,3,30,woman
+1093,eu-family,Father,მამა,This is my father.,ეს მამაჩემია.,audio/en/1093.mp3,audio/parents/1093.mp3,images/1093.webp,New,3,30,man
+1094,eu-family,Sister,და,My sister is eight.,ჩემი და რვა წლისაა.,audio/en/1094.mp3,audio/parents/1094.mp3,images/1094.webp,New,3,30,girl
+1095,eu-family,Brother,ძმა,My brother likes cars.,ჩემს ძმას მანქანები უყვარს.,audio/en/1095.mp3,audio/parents/1095.mp3,images/1095.webp,New,3,30,boy
+1096,eu-family,Grandmother,ბებია,My grandmother can cook.,ბებიაჩემს საჭმლის მომზადება შეუძლია.,audio/en/1096.mp3,audio/parents/1096.mp3,images/1096.webp,New,3,30,old-woman
+1097,eu-family,Grandfather,პაპა,My grandfather reads books.,პაპაჩემი წიგნებს კითხულობს.,audio/en/1097.mp3,audio/parents/1097.mp3,images/1097.webp,New,3,30,old-man
+1098,eu-food,Food,საჭმელი,I like this food.,მე ეს საჭმელი მომწონს.,audio/en/1098.mp3,audio/parents/1098.mp3,images/1098.webp,New,3,32,fork-and-knife-with-plate
+1099,eu-food,Chicken,ქათმის ხორცი/ქათამი,I like chicken.,მე ქათმის ხორცი მიყვარს.,audio/en/1099.mp3,audio/parents/1099.mp3,images/1099.webp,New,3,32,poultry-leg
+1100,eu-food,Fish,თევზი,We eat fish.,ჩვენ თევზს ვჭამთ.,audio/en/1100.mp3,audio/parents/1100.mp3,images/1100.webp,New,3,32,fish
+1101,eu-food,Ice cream,ნაყინი,I like ice cream.,მე ნაყინი მიყვარს.,audio/en/1101.mp3,audio/parents/1101.mp3,images/1101.webp,New,3,32,soft-ice-cream
+1102,eu-food,Juice,წვენი,I drink apple juice.,მე ვაშლის წვენს ვსვამ.,audio/en/1102.mp3,audio/parents/1102.mp3,images/1102.webp,New,3,32,beverage-box
+1103,eu-food,Cookies,ორცხობილები,Can I have two cookies?,შეიძლება ორი ორცხობილა ავიღო?,audio/en/1103.mp3,audio/parents/1103.mp3,images/1103.webp,New,3,34,cookie
+1104,eu-food,Bread,პური,I eat bread.,მე პურს ვჭამ.,audio/en/1104.mp3,audio/parents/1104.mp3,images/1104.webp,New,3,36,bread
+1105,eu-food,Cake,ნამცხვარი,The cake is big.,ნამცხვარი დიდია.,audio/en/1105.mp3,audio/parents/1105.mp3,images/1105.webp,New,3,36,shortcake
+1106,eu-food,Pizza,პიცა,I want pizza.,მე პიცა მინდა.,audio/en/1106.mp3,audio/parents/1106.mp3,images/1106.webp,New,3,36,pizza
+1107,eu-food,Rice,ბრინჯი,I like rice.,მე ბრინჯი მიყვარს.,audio/en/1107.mp3,audio/parents/1107.mp3,images/1107.webp,New,3,36,cooked-rice
+1108,eu-sounds-2,Bat,ტაფელი (ბეისბოლის),I hit the ball with a bat.,ბურთს ტაფელით ვურტყამ.,audio/en/1108.mp3,audio/parents/1108.mp3,images/1108.webp,New,3,38,baseball
+1109,eu-sounds-2,Bed,საწოლი,I sleep in my bed.,მე ჩემს საწოლში მძინავს.,audio/en/1109.mp3,audio/parents/1109.mp3,images/1109.webp,New,3,38,bed
+1110,eu-sounds-2,Bib,წინსაფარი (ჩვილის),The baby has a bib.,ჩვილს წინსაფარი უკეთია.,audio/en/1110.mp3,audio/parents/1110.mp3,images/1110.webp,New,3,38,custom:bib
+1111,eu-sounds-2,Map,რუკა,Look at the map.,შეხედე რუკას.,audio/en/1111.mp3,audio/parents/1111.mp3,images/1111.webp,New,3,38,world-map
+1112,eu-sounds-2,Mop,ცოცხი,Mom has a mop.,დედას ცოცხი უჭირავს.,audio/en/1112.mp3,audio/parents/1112.mp3,images/1112.webp,New,3,38,custom:mop
+1113,eu-sounds-2,Net,ბადე,The fish is in the net.,თევზი ბადეშია.,audio/en/1113.mp3,audio/parents/1113.mp3,images/1113.webp,New,3,38,goal-net
+1114,eu-sounds-2,Pin,ქინძისთავი,I have a pin.,მე ქინძისთავი მაქვს.,audio/en/1114.mp3,audio/parents/1114.mp3,images/1114.webp,New,3,38,pushpin
+1115,eu-sounds-2,Pot,ქოთანი,The soup is in the pot.,წვნიანი ქოთანშია.,audio/en/1115.mp3,audio/parents/1115.mp3,images/1115.webp,New,3,38,pot-of-food
+1116,eu-sounds-2,Nut,კაკალი,The squirrel eats a nut.,ციყვი კაკალს ჭამს.,audio/en/1116.mp3,audio/parents/1116.mp3,images/1116.webp,New,3,38,chestnut
+1117,eu-sounds-2,Tub,აბაზანა,The baby is in the tub.,ჩვილი აბაზანაშია.,audio/en/1117.mp3,audio/parents/1117.mp3,images/1117.webp,New,3,38,bathtub
+1118,eu-nature,Nature,ბუნება,I love nature.,მე ბუნება მიყვარს.,audio/en/1118.mp3,audio/parents/1118.mp3,images/1118.webp,New,3,40,national-park
+1119,eu-nature,Flower,ყვავილი,The flower is pink.,ყვავილი ვარდისფერია.,audio/en/1119.mp3,audio/parents/1119.mp3,images/1119.webp,New,3,40,blossom
+1120,eu-nature,Hill,გორაკი,We walk up the hill.,ჩვენ გორაკზე ავდივართ.,audio/en/1120.mp3,audio/parents/1120.mp3,images/1120.webp,New,3,40,mountain
+1121,eu-nature,Lake,ტბა,The lake is blue.,ტბა ლურჯია.,audio/en/1121.mp3,audio/parents/1121.mp3,images/1121.webp,New,3,40,canoe
+1122,eu-nature,River,მდინარე,Fish live in the river.,თევზები მდინარეში ცხოვრობენ.,audio/en/1122.mp3,audio/parents/1122.mp3,images/1122.webp,New,3,40,water-wave
+1123,eu-nature,Rock,"ქვა, კლდე",I sit on a rock.,მე ქვაზე ვზივარ.,audio/en/1123.mp3,audio/parents/1123.mp3,images/1123.webp,New,3,40,rock
+1124,eu-nature,Tree,ხე,A bird is in the tree.,ჩიტი ხეზეა.,audio/en/1124.mp3,audio/parents/1124.mp3,images/1124.webp,New,3,40,deciduous-tree
+1125,eu-nature,See,დანახვა,I can see a bird.,მე ჩიტს ვხედავ.,audio/en/1125.mp3,audio/parents/1125.mp3,images/1125.webp,New,3,41,eye
+1126,eu-playtime,Playtime,თამაშის დრო,It's playtime!,თამაშის დროა!,audio/en/1126.mp3,audio/parents/1126.mp3,images/1126.webp,New,3,42,playground-slide
+1127,eu-playtime,Fly a kite,აფრინო ფრანი,Let's fly a kite.,"მოდი, ფრანი გავუშვათ.",audio/en/1127.mp3,audio/parents/1127.mp3,images/1127.webp,New,3,42,kite
+1128,eu-playtime,Jump rope,სახტუნაო თოკი,I can jump rope.,მე სახტუნაო თოკით ხტომა შემიძლია.,audio/en/1128.mp3,audio/parents/1128.mp3,images/1128.webp,New,3,42,custom:jump-rope
+1129,eu-playtime,Play soccer,ფეხბურთის თამაში,We play soccer.,ჩვენ ფეხბურთს ვთამაშობთ.,audio/en/1129.mp3,audio/parents/1129.mp3,images/1129.webp,New,3,42,soccer-ball
+1130,eu-playtime,Ride a bike,ველოსიპედის ტარება,I can ride a bike.,მე ველოსიპედის ტარება შემიძლია.,audio/en/1130.mp3,audio/parents/1130.mp3,images/1130.webp,New,3,42,person-biking
+1131,eu-playtime,Help,დახმარება,Can you help me?,შეგიძლია დამეხმარო?,audio/en/1131.mp3,audio/parents/1131.mp3,images/1131.webp,New,3,44,open-hands
+1132,eu-playtime,Please,გთხოვ!,Please sit down.,"გთხოვ, დაჯექი.",audio/en/1132.mp3,audio/parents/1132.mp3,images/1132.webp,New,3,44,pleading-face
+1133,eu-small-animals,Animals,ცხოველები,I like animals.,მე ცხოველები მიყვარს.,audio/en/1133.mp3,audio/parents/1133.mp3,images/1133.webp,New,3,46,paw-prints
+1134,eu-small-animals,Ant,ჭიანჭველა,The ant is small.,ჭიანჭველა პატარაა.,audio/en/1134.mp3,audio/parents/1134.mp3,images/1134.webp,New,3,46,ant
+1135,eu-small-animals,Frog,ბაყაყი,A frog is in the lake.,ბაყაყი ტბაშია.,audio/en/1135.mp3,audio/parents/1135.mp3,images/1135.webp,New,3,46,frog
+1136,eu-small-animals,Spider,ობობა,The spider has eight legs.,ობობას რვა ფეხი აქვს.,audio/en/1136.mp3,audio/parents/1136.mp3,images/1136.webp,New,3,46,spider
+1137,eu-small-animals,Turtle,კუ,The turtle can swim.,კუს ცურვა შეუძლია.,audio/en/1137.mp3,audio/parents/1137.mp3,images/1137.webp,New,3,46,turtle
+1138,eu-zoo,Bear,დათვი,The bear likes honey.,დათვს თაფლი უყვარს.,audio/en/1138.mp3,audio/parents/1138.mp3,images/1138.webp,New,3,48,bear
+1139,eu-zoo,Elephant,სპილო,The elephant is gray.,სპილო ნაცრისფერია.,audio/en/1139.mp3,audio/parents/1139.mp3,images/1139.webp,New,3,48,elephant
+1140,eu-zoo,Kangaroo,კენგურუ,The kangaroo can hop.,კენგურუს ხტომა შეუძლია.,audio/en/1140.mp3,audio/parents/1140.mp3,images/1140.webp,New,3,48,kangaroo
+1141,eu-zoo,Monkey,მაიმუნი,The monkey is funny.,მაიმუნი სასაცილოა.,audio/en/1141.mp3,audio/parents/1141.mp3,images/1141.webp,New,3,48,monkey-face
+1142,eu-zoo,Penguin,პინგვინი,The penguin can swim.,პინგვინს ცურვა შეუძლია.,audio/en/1142.mp3,audio/parents/1142.mp3,images/1142.webp,New,3,48,penguin
+1143,eu-zoo,Tiger,ვეფხვი,The tiger is big.,ვეფხვი დიდია.,audio/en/1143.mp3,audio/parents/1143.mp3,images/1143.webp,New,3,48,tiger-face
+1144,eu-zoo,Giraffe,ჟირაფი,The giraffe is tall.,ჟირაფი მაღალია.,audio/en/1144.mp3,audio/parents/1144.mp3,images/1144.webp,New,3,50,giraffe
+1145,eu-zoo,Lion,ლომი,The lion is sleeping.,ლომს სძინავს.,audio/en/1145.mp3,audio/parents/1145.mp3,images/1145.webp,New,3,50,lion
+1146,eu-zoo,Snake,გველი,The snake is green.,გველი მწვანეა.,audio/en/1146.mp3,audio/parents/1146.mp3,images/1146.webp,New,3,50,snake
+1147,eu-zoo,Zebra,ზებრა,The zebra is black and white.,ზებრა შავ-თეთრია.,audio/en/1147.mp3,audio/parents/1147.mp3,images/1147.webp,New,3,50,zebra
+1148,eu-zoo,Sorry,ბოდიში,I'm sorry!,ბოდიში!,audio/en/1148.mp3,audio/parents/1148.mp3,images/1148.webp,New,3,52,pensive-face
+1149,eu-zoo,Run,სირბილი,Tigers can run.,ვეფხვებს სირბილი შეუძლიათ.,audio/en/1149.mp3,audio/parents/1149.mp3,images/1149.webp,New,3,54,person-running
+1150,eu-zoo,Swim,ცურვა,Fish can swim.,თევზებს ცურვა შეუძლიათ.,audio/en/1150.mp3,audio/parents/1150.mp3,images/1150.webp,New,3,54,person-swimming
+1151,eu-zoo,Hop,ხტომა,Rabbits can hop.,კურდღლებს ხტომა შეუძლიათ.,audio/en/1151.mp3,audio/parents/1151.mp3,images/1151.webp,New,3,54,rabbit-face
+1152,eu-sounds-3,Fan,ვენტილატორი,The fan is on.,ვენტილატორი ჩართულია.,audio/en/1152.mp3,audio/parents/1152.mp3,images/1152.webp,New,3,56,custom:fan
+1153,eu-sounds-3,Fox,მელია,The fox is orange.,მელია ნარინჯისფერია.,audio/en/1153.mp3,audio/parents/1153.mp3,images/1153.webp,New,3,56,fox
+1154,eu-sounds-3,Lip,ტუჩი,Touch your lip.,შეეხე შენს ტუჩს.,audio/en/1154.mp3,audio/parents/1154.mp3,images/1154.webp,New,3,56,kiss-mark
+1155,eu-sounds-3,Log,მორი,The frog is on a log.,ბაყაყი მორზეა.,audio/en/1155.mp3,audio/parents/1155.mp3,images/1155.webp,New,3,56,wood
+1156,eu-sounds-3,Rug,ხალიჩა,The rug is on the floor.,ხალიჩა იატაკზეა.,audio/en/1156.mp3,audio/parents/1156.mp3,images/1156.webp,New,3,56,custom:carpet
+1157,eu-sounds-3,Sun,მზე,The sun is hot.,მზე ცხელია.,audio/en/1157.mp3,audio/parents/1157.mp3,images/1157.webp,New,3,56,sun
+1158,eu-sounds-3,Van,ფურგონი,The van is white.,ფურგონი თეთრია.,audio/en/1158.mp3,audio/parents/1158.mp3,images/1158.webp,New,3,56,minibus
+1159,eu-sounds-3,Vet,ვეტერინარი,The vet helps animals.,ვეტერინარი ცხოველებს ეხმარება.,audio/en/1159.mp3,audio/parents/1159.mp3,images/1159.webp,New,3,56,stethoscope
+1160,eu-sounds-3,Walk,ფეხით სიარული,We walk to the park.,ჩვენ პარკში ფეხით მივდივართ.,audio/en/1160.mp3,audio/parents/1160.mp3,images/1160.webp,New,3,56,person-walking
+1161,eu-sounds-3,Zip,ელვა-შესაკრავი,Zip up your coat.,ქურთუკი შეიკარი.,audio/en/1161.mp3,audio/parents/1161.mp3,images/1161.webp,New,3,56,custom:zip
+1162,eu-body,Body,ტანი,Move your body.,ტანი ამოძრავე.,audio/en/1162.mp3,audio/parents/1162.mp3,images/1162.webp,New,3,58,person-standing
+1163,eu-body,Arm,მკლავი,Raise your arm.,ასწიე მკლავი.,audio/en/1163.mp3,audio/parents/1163.mp3,images/1163.webp,New,3,58,flexed-biceps
+1164,eu-body,Hand,ხელი,Wave your hand.,ხელი დაუქნიე.,audio/en/1164.mp3,audio/parents/1164.mp3,images/1164.webp,New,3,58,raised-hand
+1165,eu-body,Finger,თითი,Point with your finger.,თითით აჩვენე.,audio/en/1165.mp3,audio/parents/1165.mp3,images/1165.webp,New,3,58,index-pointing-up
+1166,eu-body,Leg,ფეხი,Shake your leg.,ფეხი შეარხიე.,audio/en/1166.mp3,audio/parents/1166.mp3,images/1166.webp,New,3,58,leg
+1167,eu-body,Foot,ტერფი,Stomp your foot.,ფეხი დააბაკუნე.,audio/en/1167.mp3,audio/parents/1167.mp3,images/1167.webp,New,3,58,foot
+1168,eu-body,Toe,ფეხის თითი,Touch your toe.,შეეხე ფეხის თითს.,audio/en/1168.mp3,audio/parents/1168.mp3,images/1168.webp,New,3,58,footprints
+1169,eu-body,Face,სახე,I have a happy face.,მე მხიარული სახე მაქვს.,audio/en/1169.mp3,audio/parents/1169.mp3,images/1169.webp,New,3,60,smiling-face-with-smiling-eyes
+1170,eu-body,Eye,თვალი,Close your eyes.,დახუჭე თვალები.,audio/en/1170.mp3,audio/parents/1170.mp3,images/1170.webp,New,3,60,eye
+1171,eu-body,Ear,ყური,Touch your ear.,შეეხე ყურს.,audio/en/1171.mp3,audio/parents/1171.mp3,images/1171.webp,New,3,60,ear
+1172,eu-body,Mouth,პირი,Open your mouth.,გააღე პირი.,audio/en/1172.mp3,audio/parents/1172.mp3,images/1172.webp,New,3,60,mouth
+1173,eu-body,Nose,ცხვირი,Touch your nose.,შეეხე ცხვირს.,audio/en/1173.mp3,audio/parents/1173.mp3,images/1173.webp,New,3,60,nose
+1174,eu-habits,Clap,ტაშის დაკვრა,Clap your hands!,ტაში დაუკარი!,audio/en/1174.mp3,audio/parents/1174.mp3,images/1174.webp,New,3,61,clapping-hands
+1175,eu-habits,Stomp,ფეხების ბაკუნი,Stomp your feet!,ფეხები დააბაკუნე!,audio/en/1175.mp3,audio/parents/1175.mp3,images/1175.webp,New,3,61,footprints
+1176,eu-habits,Tap,მიკაკუნება,Tap your head.,თავზე მიიკაკუნე.,audio/en/1176.mp3,audio/parents/1176.mp3,images/1176.webp,New,3,63,backhand-index-pointing-down
+1177,eu-habits,Excuse me,ბოდიში,Excuse me!,ბოდიში!,audio/en/1177.mp3,audio/parents/1177.mp3,images/1177.webp,New,3,62,person-raising-hand
+1178,eu-habits,Brush my hair,დავივარცხნო თმა,I brush my hair.,მე თმას ვივარცხნი.,audio/en/1178.mp3,audio/parents/1178.mp3,images/1178.webp,New,3,64,hair-pick
+1179,eu-habits,Brush my teeth,გავიხეხო კბილები,I brush my teeth.,მე კბილებს ვიხეხავ.,audio/en/1179.mp3,audio/parents/1179.mp3,images/1179.webp,New,3,64,toothbrush
+1180,eu-habits,Wash my face,სახის დაბანა,I wash my face.,მე სახეს ვიბან.,audio/en/1180.mp3,audio/parents/1180.mp3,images/1180.webp,New,3,64,droplet
+1181,eu-habits,Wash my hands,ხელების დაბანა,I wash my hands.,მე ხელებს ვიბან.,audio/en/1181.mp3,audio/parents/1181.mp3,images/1181.webp,New,3,64,soap
+1182,eu-adjectives,Big,დიდი,The elephant is big.,სპილო დიდია.,audio/en/1182.mp3,audio/parents/1182.mp3,images/1182.webp,New,3,66,whale
+1183,eu-adjectives,Small,პატარა,The ant is small.,ჭიანჭველა პატარაა.,audio/en/1183.mp3,audio/parents/1183.mp3,images/1183.webp,New,3,66,mouse-face
+1184,eu-adjectives,Long,გრძელი,The train is long.,მატარებელი გრძელია.,audio/en/1184.mp3,audio/parents/1184.mp3,images/1184.webp,New,3,66,scarf
+1185,eu-adjectives,Short,მოკლე,My pencil is short.,ჩემი ფანქარი მოკლეა.,audio/en/1185.mp3,audio/parents/1185.mp3,images/1185.webp,New,3,66,crayon
+1186,eu-adjectives,New,ახალი,My shoes are new.,ჩემი ფეხსაცმელი ახალია.,audio/en/1186.mp3,audio/parents/1186.mp3,images/1186.webp,New,3,66,new-button
+1187,eu-adjectives,Fast,სწრაფი,The car is fast.,მანქანა სწრაფია.,audio/en/1187.mp3,audio/parents/1187.mp3,images/1187.webp,New,3,68,racing-car
+1188,eu-adjectives,Slow,ნელი,The snail is slow.,ლოკოკინა ნელია.,audio/en/1188.mp3,audio/parents/1188.mp3,images/1188.webp,New,3,68,snail
+1189,eu-adjectives,Noisy,ხმაურიანი,The class is noisy.,კლასი ხმაურიანია.,audio/en/1189.mp3,audio/parents/1189.mp3,images/1189.webp,New,3,68,loudspeaker
+1190,eu-adjectives,Quiet,ჩუმი,Please be quiet.,"გთხოვ, ჩუმად იყავი.",audio/en/1190.mp3,audio/parents/1190.mp3,images/1190.webp,New,3,68,shushing-face
+1191,eu-transport,Bike,ველოსიპედი,My bike is blue.,ჩემი ველოსიპედი ლურჯია.,audio/en/1191.mp3,audio/parents/1191.mp3,images/1191.webp,New,3,67,bicycle
+1192,eu-transport,Boat,ნავი,The boat is on the lake.,ნავი ტბაზეა.,audio/en/1192.mp3,audio/parents/1192.mp3,images/1192.webp,New,3,72,sailboat
+1193,eu-transport,Bus,ავტობუსი,I go to school by bus.,მე სკოლაში ავტობუსით დავდივარ.,audio/en/1193.mp3,audio/parents/1193.mp3,images/1193.webp,New,3,72,bus
+1194,eu-transport,Train,მატარებელი,The train is fast.,მატარებელი სწრაფია.,audio/en/1194.mp3,audio/parents/1194.mp3,images/1194.webp,New,3,72,locomotive
+1195,eu-transport,Truck,სატვირთო მანქანა,The truck is big.,სატვირთო მანქანა დიდია.,audio/en/1195.mp3,audio/parents/1195.mp3,images/1195.webp,New,3,72,delivery-truck
+1196,eu-sounds-4,Beet,ჭარხალი,A beet is red.,ჭარხალი წითელია.,audio/en/1196.mp3,audio/parents/1196.mp3,images/1196.webp,New,3,74,custom:beet
+1197,eu-sounds-4,Bone,ძვალი,The dog has a bone.,ძაღლს ძვალი აქვს.,audio/en/1197.mp3,audio/parents/1197.mp3,images/1197.webp,New,3,74,bone
+1198,eu-sounds-4,Cube,კუბი,The cube is blue.,კუბი ლურჯია.,audio/en/1198.mp3,audio/parents/1198.mp3,images/1198.webp,New,3,74,custom:cube
+1199,eu-sounds-4,Dive,ყვინთვა,I can dive.,მე ყვინთვა შემიძლია.,audio/en/1199.mp3,audio/parents/1199.mp3,images/1199.webp,New,3,74,diving-mask
+1200,eu-sounds-4,Lime,ლაიმი,The lime is green.,ლაიმი მწვანეა.,audio/en/1200.mp3,audio/parents/1200.mp3,images/1200.webp,New,3,74,lime
+1201,eu-sounds-4,Mule,ჯორი,The mule is brown.,ჯორი ყავისფერია.,audio/en/1201.mp3,audio/parents/1201.mp3,images/1201.webp,New,3,74,donkey
+1202,eu-sounds-4,Peek,თვალთვალი,I peek out the window.,ფანჯრიდან ვიჭყიტები.,audio/en/1202.mp3,audio/parents/1202.mp3,images/1202.webp,New,3,74,face-with-peeking-eye
+1203,eu-sounds-4,Rake,ფოცხი,Dad has a rake.,მამას ფოცხი უჭირავს.,audio/en/1203.mp3,audio/parents/1203.mp3,images/1203.webp,New,3,74,custom:rake
+1204,eu-sounds-4,Rose,ვარდი,The rose is red.,ვარდი წითელია.,audio/en/1204.mp3,audio/parents/1204.mp3,images/1204.webp,New,3,74,rose
+1205,eu-sounds-4,Vase,ლარნაკი,The flowers are in a vase.,ყვავილები ლარნაკშია.,audio/en/1205.mp3,audio/parents/1205.mp3,images/1205.webp,New,3,74,amphora
